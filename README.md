@@ -59,6 +59,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Spoonbill](https://spoonbill.io/) – Track bios and changes of Twitter profiles.
 - [Xquik](https://github.com/Xquik-dev/x-twitter-scraper) – MIT-licensed X/Twitter OSINT toolkit for public tweet search, account triage, follower export, network mapping, watchlist monitors, and media preservation.
 - [Smihub / Dumpor (Instagram)](https://dumpor.com/) – View and download public Instagram stories and posts anonymously.
+- [Unduhku](https://unduhku.com/) – Free browser-based TikTok downloader for saving public videos, muted MP4, MP3/M4A audio and Photo Mode slides (JPG/ZIP) without login.
 
 ## Geolocation & Maps
 
